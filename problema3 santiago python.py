@@ -1,3 +1,6 @@
+# Autor: Santiago Guzmán
+# Archivo: problema3 santiago python.py
+# Fecha: 2026-12-06
 inventario = [
     ["A001", "Cuaderno", 12, 20],
     ["A002", "Lapiz", 50, 30],
